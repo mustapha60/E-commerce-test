@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## 📊 SQL Data Engineering Project
 
 A **data engineering pipeline** built using SQL to demonstrate core skills in data ingestion, cleaning, transformation, and analytics. 
@@ -32,3 +33,7 @@ Click the project name below to view the tools i used to build this.
 
 
 # E-commerce-Data-Warehouse
+=======
+# E-commerce-test
+this is just a test 
+>>>>>>> ea4716b967721af446c2d6a94f9191785d028088
